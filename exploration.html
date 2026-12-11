@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>深空探索 · 星辰之家</title>
+<meta name="description" content="从旅行者号到新视野号，从哈勃到韦布，人类如何一步步走进深空。任务年表、探测器坐标、望远镜口径与下一站计划。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星辰之家首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+        <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+        <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">
+        <strong>星辰之家</strong>
+        <em>COSMIC HOUSE</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html" class="active">深空探索</a>
+      <a href="news.html">太空资讯</a>
+      <a href="planets.html">星球图鉴</a>
+      <a href="contact.html">星际留言</a>
+    </nav>
+
+    <div class="header-side">
+      <span class="header-coord">40.09°N · 116.30°E</span>
+      <a class="btn btn--ghost btn--sm" href="news.html">观测日志</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">首页</a>
+  <a href="about.html">关于宇宙</a>
+  <a href="exploration.html" class="active">深空探索</a>
+  <a href="news.html">太空资讯</a>
+  <a href="planets.html">星球图鉴</a>
+  <a href="contact.html">星际留言</a>
+  <span class="m-coord">BEIJING · 40.09°N 116.30°E</span>
+</div>
+
+<main>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero page-hero--orbit">
+    <img src="images/banner-explore.jpg" alt="宇航员在国际空间站外进行太空行走" data-parallax="0.12">
+    <div class="orbit-deco" aria-hidden="true">
+      <span class="ring ring--1"></span>
+      <span class="ring ring--2"></span>
+      <span class="ring ring--3"></span>
+      <i class="ring-dot"></i>
+    </div>
+    <div class="container page-hero-inner">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="index.html">首页</a><span class="sep">/</span><span>深空探索</span>
+      </nav>
+      <p class="eyebrow eyebrow--left">DEEP SPACE</p>
+      <h1>深空探索</h1>
+      <p class="page-sub">
+        1977 年，两艘旅行者号带着一张镀金唱片离开地球。今天，它们已经飞出日球层，
+        以每秒 17 公里的速度，成为人类走得最远的信使。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 序 ============ -->
+  <section class="section section--tight">
+    <div class="container split">
+      <div class="split-copy reveal">
+        <p class="eyebrow eyebrow--left">WE LEFT THE CRADLE</p>
+        <h2 class="section-title">我们出发了</h2>
+        <p class="body-text">
+          1972 年，先驱者 10 号穿过火星与木星之间的小行星带，第一次把人类的金属送进太阳系深处。
+          五年后，旅行者 1 号与 2 号接力出发，借助木星、土星的引力弹弓，一路向外。
+        </p>
+        <p class="body-text">
+          它们没有返程票。2012 年，旅行者 1 号越过日球层顶，成为第一个进入星际空间的人造物体；
+          而它携带的镀金唱片上，录着 55 种语言的问候、90 分钟的音乐，和一张地球的坐标图。
+        </p>
+        <div class="mini-stats">
+          <div><strong>167</strong><span>AU · 旅行者 1 号距日</span></div>
+          <div><strong>23.1</strong><span>小时 · 单向光行时</span></div>
+          <div><strong>49</strong><span>年 · 已飞行时长</span></div>
+        </div>
+        <a class="link-arrow" href="#coordinates">看看它们现在在哪</a>
+      </div>
+
+      <figure class="split-media reveal framed" data-tilt>
+        <img src="images/earthrise.jpg" alt="从月球轨道回望升起的地球" loading="lazy">
+        <div class="float-badge">
+          <strong>1968</strong>
+          <span>人类第一次在另一个世界回望地球</span>
+        </div>
+        <figcaption>APOLLO 8 · EARTHRISE · 1968</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 深空坐标 ============ -->
+  <section class="section" id="coordinates">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">COSMIC COORDINATES</p>
+        <h2 class="section-title">它们现在在哪里</h2>
+        <p class="section-desc">
+          横轴以天文单位（AU，地球到太阳的距离约 1.5 亿公里）计，采用对数刻度，越往右，声音越晚抵达。
+        </p>
+      </div>
+
+      <div class="probe-scale reveal">
+        <div class="probe-track" id="probeTrack">
+          <div class="probe-axis"></div>
+          <div class="probe-marker probe-marker" style="--atp:.131" data-side="up">
+            <span class="probe-dot"></span>
+            <strong>地球</strong>
+            <em>1 AU</em>
+          </div>
+          <div class="probe-marker" style="--atp:.344" data-side="down">
+            <span class="probe-dot"></span>
+            <strong>木星</strong>
+            <em>5.2 AU</em>
+          </div>
+          <div class="probe-marker" style="--atp:.4438" data-side="up">
+            <span class="probe-dot"></span>
+            <strong>土星</strong>
+            <em>9.5 AU</em>
+          </div>
+          <div class="probe-marker" style="--atp:.648" data-side="down">
+            <span class="probe-dot"></span>
+            <strong>海王星</strong>
+            <em>30 AU</em>
+          </div>
+          <div class="probe-marker probe-marker--craft" style="--atp:.779" data-side="up">
+            <span class="probe-dot"></span>
+            <strong>新视野号</strong>
+            <em>61 AU · 2015 飞掠冥王星</em>
+          </div>
+          <div class="probe-marker probe-marker--craft" style="--atp:.9327" data-side="down">
+            <span class="probe-dot"></span>
+            <strong>旅行者 2 号</strong>
+            <em>139 AU · 1977 发射</em>
+          </div>
+          <div class="probe-marker probe-marker--craft probe-marker--end" style="--atp:.9671" data-side="up">
+            <span class="probe-dot"></span>
+            <strong>旅行者 1 号</strong>
+            <em>167 AU · 人类最远</em>
+          </div>
+        </div>
+        <div class="probe-legend">
+          <span><i class="lg lg--planet"></i>行星</span>
+          <span><i class="lg lg--craft"></i>探测器</span>
+          <span class="probe-note">数据为 2026 年近似值 · 来源 NASA / JPL</span>
+        </div>
+      </div>
+
+      <div class="probe-cards">
+        <article class="probe-card reveal" data-tilt>
+          <p class="probe-year">1977 · 发射</p>
+          <h3>旅行者 1 号</h3>
+          <p>人类飞得最远的机器。拍下「暗淡蓝点」，2012 年进入星际空间，至今仍在与地球通话。</p>
+          <dl class="probe-spec">
+            <div><dt>距日</dt><dd>167 AU</dd></div>
+            <div><dt>速度</dt><dd>17.0 km/s</dd></div>
+            <div><dt>光行时</dt><dd>约 23 小时</dd></div>
+          </dl>
+        </article>
+        <article class="probe-card reveal" style="--delay:.08s" data-tilt>
+          <p class="probe-year">2006 · 发射</p>
+          <h3>新视野号</h3>
+          <p>以 58,000 公里/小时创下发射时最快纪录，2015 年掠过冥王星，让「心形冰原」第一次出现在人类眼前。</p>
+          <dl class="probe-spec">
+            <div><dt>距日</dt><dd>61 AU</dd></div>
+            <div><dt>速度</dt><dd>14.0 km/s</dd></div>
+            <div><dt>飞掠</dt><dd>冥王星 · 2015</dd></div>
+          </dl>
+        </article>
+        <article class="probe-card reveal" style="--delay:.16s" data-tilt>
+          <p class="probe-year">2018 · 发射</p>
+          <h3>帕克太阳探测器</h3>
+          <p>飞向太阳而不是离开它。它以 69 万公里/小时成为最快的人造物体，在 600 万公里外掠过日冕。</p>
+          <dl class="probe-spec">
+            <div><dt>最近</dt><dd>0.046 AU</dd></div>
+            <div><dt>速度</dt><dd>约 191 km/s</dd></div>
+            <div><dt>温度</dt><dd>约 1,400 ℃</dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <p class="data-source reveal">数据来源：NASA / JPL · Voyager Mission Status、New Horizons、Parker Solar Probe</p>
+    </div>
+  </section>
+
+  <!-- ============ 任务年表 ============ -->
+  <section class="section">
+    <div class="container split split--reverse">
+      <figure class="split-media reveal framed" data-tilt>
+        <img src="images/craft-pluto.jpg" alt="新视野号拍摄的冥王星真彩色影像" loading="lazy">
+        <div class="float-badge">
+          <strong>2015</strong>
+          <span>新视野号飞掠冥王星，人类第一次看清这颗矮行星</span>
+        </div>
+        <figcaption>PLUTO · NEW HORIZONS · NASA / JHUAPL</figcaption>
+      </figure>
+
+      <div class="split-copy reveal">
+        <p class="eyebrow eyebrow--left">MISSION LOG</p>
+        <h2 class="section-title">半个世纪的深空年表</h2>
+        <p class="body-text">从第一台进入太空的望远镜，到第一张黑洞照片——人类用五十年，把「未知」缩小到一个又一个坐标。</p>
+
+        <ol class="mission-list">
+          <li><span class="mission-year">1977</span><div><h4>旅行者 1 号、2 号发射</h4><p>带着镀金唱片，开始木星—土星—天王星—海王星的大旅行。</p></div></li>
+          <li><span class="mission-year">1990</span><div><h4>哈勃空间望远镜升空</h4><p>在大气层之上，看见了 130 亿光年外的星系与「创生之柱」。</p></div></li>
+          <li><span class="mission-year">1997</span><div><h4>卡西尼号启程</h4><p>十三年后进入土星轨道，惠更斯着陆器降落在土卫六。</p></div></li>
+          <li><span class="mission-year">2012</span><div><h4>旅行者 1 号进入星际空间</h4><p>第一次离开太阳风的保护，进入恒星际介质。</p></div></li>
+          <li><span class="mission-year">2015</span><div><h4>新视野号飞掠冥王星</h4><p>拍下心形冰原「斯普特尼克平原」，冥王星从此有了面孔。</p></div></li>
+          <li><span class="mission-year">2019</span><div><h4>人类第一张黑洞照片</h4><p>事件视界望远镜用全球八台射电望远镜，合成 M87* 的剪影。</p></div></li>
+          <li><span class="mission-year">2021</span><div><h4>韦布空间望远镜发射</h4><p>6.5 米金镜，在日地 L2 点回望宇宙的第一缕光。</p></div></li>
+          <li><span class="mission-year">2024</span><div><h4>嫦娥六号月背采样返回</h4><p>带回 1935.3 克月球背面样品，人类第一次。</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 探测器档案 ============ -->
+  <section class="section section--flush-top">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">CRAFT FILES</p>
+        <h2 class="section-title">三艘机器，三种远方</h2>
+        <p class="section-desc">它们都还在工作，或者，还在飞。</p>
+      </div>
+
+      <div class="craft-grid">
+        <article class="craft-card reveal" data-tilt>
+          <div class="craft-media"><img src="images/craft-voyager.jpg" alt="旅行者号镀金唱片的装配现场" loading="lazy"></div>
+          <div class="craft-body">
+            <span class="craft-tag">1977 · 仍在飞行</span>
+            <h3>旅行者 1 号</h3>
+            <dl class="craft-spec">
+              <div><dt>质量</dt><dd>825 kg</dd></div>
+              <div><dt>能源</dt><dd>三台同位素温差发电机</dd></div>
+              <div><dt>最远</dt><dd>167 AU（2026）</dd></div>
+              <div><dt>信使</dt><dd>镀金唱片 · 55 种语言</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="craft-card reveal" style="--delay:.08s" data-tilt>
+          <div class="craft-media"><img src="images/craft-pluto.jpg" alt="冥王星真彩色图像" loading="lazy"></div>
+          <div class="craft-body">
+            <span class="craft-tag">2006 · 柯伊伯带</span>
+            <h3>新视野号</h3>
+            <dl class="craft-spec">
+              <div><dt>质量</dt><dd>478 kg</dd></div>
+              <div><dt>最快</dt><dd>58,000 km/h（发射）</dd></div>
+              <div><dt>飞掠</dt><dd>冥王星 2015 · 天涯海角 2019</dd></div>
+              <div><dt>状态</dt><dd>休眠中，等待下一次唤醒</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="craft-card reveal" style="--delay:.16s" data-tilt>
+          <div class="craft-media"><img src="images/craft-perseverance.jpg" alt="毅力号火星车与机智号直升机的自拍" loading="lazy"></div>
+          <div class="craft-body">
+            <span class="craft-tag">2020 · 火星表面</span>
+            <h3>毅力号</h3>
+            <dl class="craft-spec">
+              <div><dt>质量</dt><dd>1,025 kg</dd></div>
+              <div><dt>任务</dt><dd>寻找古代微生物痕迹</dd></div>
+              <div><dt>伙伴</dt><dd>机智号 · 首架地外飞行器</dd></div>
+              <div><dt>样品</dt><dd>已封装多管岩芯，等待取回</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 望远镜口径 ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">SIZE MATTERS</p>
+        <h2 class="section-title">看得更远，先要更大</h2>
+        <p class="section-desc">
+          口径决定集光力，也决定能看多暗。圆圈为对数比例示意，并非等比例。
+        </p>
+      </div>
+
+      <div class="scope-grid">
+        <article class="scope-card reveal">
+          <div class="scope-circle" style="--d:34"><span>2.4<span>m</span></span></div>
+          <h3>哈勃</h3>
+          <p>1990 · 紫外 / 可见光 / 近红外</p>
+          <em>在近地轨道，绕地球 95 分钟一圈</em>
+        </article>
+        <article class="scope-card reveal" style="--delay:.06s">
+          <div class="scope-circle" style="--d:66"><span>6.5<span>m</span></span></div>
+          <h3>韦布</h3>
+          <p>2021 · 中红外</p>
+          <em>18 块金镜拼成，工作在 −233 ℃</em>
+        </article>
+        <article class="scope-card reveal" style="--delay:.12s">
+          <div class="scope-circle" style="--d:34"><span>2<span>m</span></span></div>
+          <h3>巡天空间望远镜</h3>
+          <p>中国 · 与空间站共轨</p>
+          <em>视场是哈勃的 300 倍以上</em>
+        </article>
+        <article class="scope-card reveal" style="--delay:.18s">
+          <div class="scope-circle scope-circle--fast" style="--d:112"><span>500<span>m</span></span></div>
+          <h3>FAST</h3>
+          <p>中国 · 500 米球面射电望远镜</p>
+          <em>已发现超过 900 颗脉冲星</em>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 引言带 ============ -->
+  <section class="band band--short">
+    <div class="band-bg"><img src="images/band-meaning.jpg" alt="月球地平线上的地球" loading="lazy" data-parallax="0.1"></div>
+    <div class="container band-inner">
+      <blockquote class="reveal">
+        「宇宙比任何人想象的都更陌生，<br>也更值得一去。」
+      </blockquote>
+      <p class="band-cite reveal">— 卡尔·萨根《宇宙》</p>
+    </div>
+  </section>
+
+  <!-- ============ 下一站 ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">NEXT STOP</p>
+        <h2 class="section-title">下一站</h2>
+        <p class="section-desc">正在建造、正在排队、正在图纸上的远方。</p>
+      </div>
+
+      <div class="future-grid">
+        <article class="future-card reveal" data-tilt>
+          <span class="future-no">01</span>
+          <h3>重返月球</h3>
+          <p>阿尔忒弥斯计划把宇航员送回月球南极，寻找水冰，也为更远的火星做一次预演。</p>
+          <em>2020s</em>
+        </article>
+        <article class="future-card reveal" style="--delay:.06s" data-tilt>
+          <span class="future-no">02</span>
+          <h3>取回火星样品</h3>
+          <p>毅力号已经把岩芯封装好，接下来的问题是如何把它们带回地球——这需要三次发射。</p>
+          <em>2030s</em>
+        </article>
+        <article class="future-card reveal" style="--delay:.12s" data-tilt>
+          <span class="future-no">03</span>
+          <h3>给系外行星拍一张照</h3>
+          <p>下一代空间望远镜计划用星影仪遮挡恒星，直接拍下另一颗地球的光点。</p>
+          <em>2040s</em>
+        </article>
+        <article class="future-card reveal" style="--delay:.18s" data-tilt>
+          <span class="future-no">04</span>
+          <h3>向星际空间发射光帆</h3>
+          <p>「突破摄星」构想用激光推动厘米级光帆，以 20% 光速飞向比邻星。</p>
+          <em>构想中</em>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-strip">
+    <div class="container cta-strip-inner reveal">
+      <div>
+        <h2>下一封信，来自更远的地方</h2>
+        <p>深空探测的每一次更新，都会先出现在「太空资讯」。</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn--gold magnetic" href="news.html">读太空资讯
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="planets.html">回到太阳系</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="星辰之家首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+          <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+          <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <strong>星辰之家</strong>
+          <em>COSMIC HOUSE</em>
+        </span>
+      </a>
+      <p>用好奇心丈量宇宙，用文字收藏星光。这是一份写给所有仰望者的太空手记。</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="微博">微博</a>
+        <a href="#" aria-label="哔哩哔哩">B 站</a>
+        <a href="#" aria-label="小红书">小红书</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>探索</h4>
+      <a href="index.html">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html">深空探索</a>
+      <a href="planets.html">星球图鉴</a>
+      <a href="news.html">太空资讯</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>关于</h4>
+      <a href="about.html">我们的故事</a>
+      <a href="contact.html">星际留言</a>
+      <a href="contact.html#faq">常见问题</a>
+      <a href="contact.html">参观预约</a>
+    </div>
+
+    <div class="footer-sub">
+      <h4>订阅星讯</h4>
+      <p>每月一封，只写值得抬头看的事。没有垃圾邮件，只有星光。</p>
+      <form class="sub-form" data-subscribe>
+        <input type="email" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit" aria-label="订阅">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 星辰之家 COSMIC HOUSE · 保留所有权利</span>
+    <span class="credits">图片来源：NASA / ESA / JPL-Caltech · 仅用于课程学习</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

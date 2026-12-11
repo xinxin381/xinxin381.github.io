@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星球图鉴 · 星辰之家</title>
+<meta name="description" content="太阳系八大行星图鉴：距离、直径、公转周期与表面温度，一页看懂我们的邻居。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星辰之家首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+        <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+        <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+      </svg>
+      <span class="brand-text"><strong>星辰之家</strong><em>COSMIC HOUSE</em></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html">深空探索</a>
+      <a href="news.html">太空资讯</a>
+      <a href="planets.html" class="active">星球图鉴</a>
+      <a href="contact.html">星际留言</a>
+    </nav>
+    <div class="header-side">
+      <span class="header-coord">40.09°N · 116.30°E</span>
+      <a class="btn btn--ghost btn--sm" href="news.html">观测日志</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">首页</a>
+  <a href="about.html">关于宇宙</a>
+  <a href="exploration.html">深空探索</a>
+  <a href="news.html">太空资讯</a>
+  <a href="planets.html" class="active">星球图鉴</a>
+  <a href="contact.html">星际留言</a>
+  <span class="m-coord">BEIJING · 40.09°N 116.30°E</span>
+</div>
+
+<main>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <img src="images/banner-planets.jpg" alt="深空中的星系与星光">
+    <div class="container page-hero-inner">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="index.html">首页</a><span class="sep">/</span><span>星球图鉴</span>
+      </nav>
+      <p class="eyebrow eyebrow--left">PLANETARY ATLAS</p>
+      <h1>星球图鉴</h1>
+      <p class="page-sub">
+        八颗行星，一颗恒星，46 亿年的共同旅程。
+        这一页，是你认识邻居们的起点。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ ATLAS ============ -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="planets-lead reveal">
+        <p>
+          按与太阳的距离排列，从炙热的水星到幽蓝的海王星。行星本身并不发光，
+          它们只是把太阳的光，折射成我们看见的模样。
+        </p>
+        <span class="source">DATA · NASA PLANETARY FACT SHEET</span>
+      </div>
+
+      <div class="planets-grid">
+
+        <article class="planet-tile reveal">
+          <div class="thumb"><img src="images/planet-mercury.png" alt="水星" loading="lazy"></div>
+          <h3>水星 <em>MERCURY</em></h3>
+          <p class="tile-sub">离太阳最近的行星</p>
+          <dl>
+            <div><dt>距日</dt><dd>0.39 AU</dd></div>
+            <div><dt>直径</dt><dd>4,879 km</dd></div>
+            <div><dt>公转</dt><dd>88 天</dd></div>
+            <div><dt>温度</dt><dd>-173 ~ 427℃</dd></div>
+          </dl>
+        </article>
+
+        <article class="planet-tile reveal" style="--delay:.06s">
+          <div class="thumb"><img src="images/planet-venus.png" alt="金星" loading="lazy"></div>
+          <h3>金星 <em>VENUS</em></h3>
+          <p class="tile-sub">最热的“姐妹星”</p>
+          <dl>
+            <div><dt>距日</dt><dd>0.72 AU</dd></div>
+            <div><dt>直径</dt><dd>12,104 km</dd></div>
+            <div><dt>公转</dt><dd>225 天</dd></div>
+            <div><dt>温度</dt><dd>约 465℃</dd></div>
+          </dl>
+        </article>
+
+        <article class="planet-tile reveal" style="--delay:.12s">
+          <div class="thumb"><img src="images/planet-earth.png" alt="地球" loading="lazy"></div>
+          <h3>地球 <em>EARTH</em></h3>
+          <p class="tile-sub">唯一已知的生命家园</p>
+          <dl>
+            <div><dt>距日</dt><dd>1.00 AU</dd></div>
+            <div><dt>直径</dt><dd>12,742 km</dd></div>
+            <div><dt>公转</dt><dd>365.25 天</dd></div>
+            <div><dt>温度</dt><dd>平均 15℃</dd></div>
+          </dl>
+        </article>
+
+        <article class="planet-tile reveal" style="--delay:.18s">
+          <div class="thumb"><img src="images/planet-mars.png" alt="火星" loading="lazy"></div>
+          <h3>火星 <em>MARS</em></h3>
+          <p class="tile-sub">红色的下一个目标</p>
+          <dl>
+            <div><dt>距日</dt><dd>1.52 AU</dd></div>
+            <div><dt>直径</dt><dd>6,779 km</dd></div>
+            <div><dt>公转</dt><dd>687 天</dd></div>
+            <div><dt>温度</dt><dd>平均 -63℃</dd></div>
+          </dl>
+        </article>
+
+        <article class="planet-tile reveal">
+          <div class="thumb"><img src="images/planet-jupiter.png" alt="木星" loading="lazy"></div>
+          <h3>木星 <em>JUPITER</em></h3>
+          <p class="tile-sub">太阳系的巨人</p>
+          <dl>
+            <div><dt>距日</dt><dd>5.20 AU</dd></div>
+            <div><dt>直径</dt><dd>139,820 km</dd></div>
+            <div><dt>公转</dt><dd>11.86 年</dd></div>
+            <div><dt>温度</dt><dd>约 -110℃</dd></div>
+          </dl>
+        </article>
+
+        <article class="planet-tile reveal" style="--delay:.06s">
+          <div class="thumb"><img src="images/planet-saturn.png" alt="土星与光环" loading="lazy"></div>
+          <h3>土星 <em>SATURN</em></h3>
+          <p class="tile-sub">光环的主人</p>
+          <dl>
+            <div><dt>距日</dt><dd>9.58 AU</dd></div>
+            <div><dt>直径</dt><dd>116,460 km</dd></div>
+            <div><dt>公转</dt><dd>29.46 年</dd></div>
+            <div><dt>温度</dt><dd>约 -140℃</dd></div>
+          </dl>
+        </article>
+
+        <article class="planet-tile reveal" style="--delay:.12s">
+          <div class="thumb"><img src="images/planet-uranus.png" alt="天王星" loading="lazy"></div>
+          <h3>天王星 <em>URANUS</em></h3>
+          <p class="tile-sub">躺着的冰巨星</p>
+          <dl>
+            <div><dt>距日</dt><dd>19.2 AU</dd></div>
+            <div><dt>直径</dt><dd>50,724 km</dd></div>
+            <div><dt>公转</dt><dd>84 年</dd></div>
+            <div><dt>温度</dt><dd>约 -195℃</dd></div>
+          </dl>
+        </article>
+
+        <article class="planet-tile reveal" style="--delay:.18s">
+          <div class="thumb"><img src="images/planet-neptune.png" alt="海王星" loading="lazy"></div>
+          <h3>海王星 <em>NEPTUNE</em></h3>
+          <p class="tile-sub">风暴之王</p>
+          <dl>
+            <div><dt>距日</dt><dd>30.1 AU</dd></div>
+            <div><dt>直径</dt><dd>49,244 km</dd></div>
+            <div><dt>公转</dt><dd>164.8 年</dd></div>
+            <div><dt>温度</dt><dd>约 -200℃</dd></div>
+          </dl>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIZE COMPARISON ============ -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">SCALE</p>
+        <h2 class="section-title">如果把它们排成一排</h2>
+        <p class="section-desc">按真实直径的平方根比例排列，从水星到海王星，尺度是一场安静的震撼。</p>
+      </div>
+
+      <div class="size-strip reveal">
+        <div class="size-item">
+          <div class="size-orb size-orb--mercury" style="--s:37"></div>
+          <span class="size-name">水星</span><span class="size-km">4,879</span>
+        </div>
+        <div class="size-item">
+          <div class="size-orb size-orb--venus" style="--s:58"></div>
+          <span class="size-name">金星</span><span class="size-km">12,104</span>
+        </div>
+        <div class="size-item">
+          <div class="size-orb size-orb--earth" style="--s:60"></div>
+          <span class="size-name">地球</span><span class="size-km">12,742</span>
+        </div>
+        <div class="size-item">
+          <div class="size-orb size-orb--mars" style="--s:44"></div>
+          <span class="size-name">火星</span><span class="size-km">6,779</span>
+        </div>
+        <div class="size-item">
+          <div class="size-orb size-orb--jupiter" style="--s:198"></div>
+          <span class="size-name">木星</span><span class="size-km">139,820</span>
+        </div>
+        <div class="size-item">
+          <div class="size-orb size-orb--saturn" style="--s:181"></div>
+          <span class="size-name">土星</span><span class="size-km">116,460</span>
+        </div>
+        <div class="size-item">
+          <div class="size-orb size-orb--uranus" style="--s:119"></div>
+          <span class="size-name">天王星</span><span class="size-km">50,724</span>
+        </div>
+        <div class="size-item">
+          <div class="size-orb size-orb--neptune" style="--s:118"></div>
+          <span class="size-name">海王星</span><span class="size-km">49,244</span>
+        </div>
+      </div>
+      <p class="size-note">直径单位：公里。为便于同屏比较，圆的直径按真实直径的平方根缩放；太阳直径约为地球的 109 倍。</p>
+    </div>
+  </section>
+
+  <!-- ============ RECORDS ============ -->
+  <section class="section section--flush-top">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">EXTREMES</p>
+        <h2 class="section-title">行星之最</h2>
+        <p class="section-desc">在太阳系里，每一个“最”都是一次对物理极限的试探。</p>
+      </div>
+
+      <div class="records reveal">
+        <div class="record">
+          <svg class="r-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <path d="M10 13.5V5a2 2 0 1 1 4 0v8.5a4 4 0 1 1-4 0Z"/><path d="M12 9v5"/>
+          </svg>
+          <strong>465<small style="font-size:15px">℃</small></strong>
+          <span>最热 · 金星</span>
+          <p>失控的温室效应，让地表温度足以熔化铅。</p>
+        </div>
+        <div class="record">
+          <svg class="r-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="11" ry="3.4" transform="rotate(-18 12 12)"/>
+          </svg>
+          <strong>139,820<small style="font-size:15px">km</small></strong>
+          <span>最大 · 木星</span>
+          <p>它的体积可以装下 1300 个地球，质量是其余行星总和的 2.5 倍。</p>
+        </div>
+        <div class="record">
+          <svg class="r-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <path d="M12 3v18M12 3l4 4M12 3 8 7M12 21l4-4M12 21l-4-4M3 12h18M3 12l4-4M3 12l4 4M21 12l-4-4M21 12l-4 4"/>
+          </svg>
+          <strong>-224<small style="font-size:15px">℃</small></strong>
+          <span>最冷 · 天王星</span>
+          <p>在大气层顶部测得的太阳系最低温度，比海王星更冷。</p>
+        </div>
+        <div class="record">
+          <svg class="r-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8"/>
+          </svg>
+          <strong>2,100<small style="font-size:15px">km/h</small></strong>
+          <span>风最快 · 海王星</span>
+          <p>超音速的大气急流，是太阳系最狂暴的天气系统。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCALE ============ -->
+  <section class="section section--flush-top">
+    <div class="container">
+      <div class="scale-box reveal">
+        <div class="scale-head">
+          <h3>如果太阳只有一个篮球那么大</h3>
+          <p>
+            太阳直径约 139 万公里。把它缩成 24 厘米的篮球，整个太阳系会变成什么样子？
+            答案是：几乎全是空的。
+          </p>
+        </div>
+
+        <div class="scale-track" aria-hidden="true">
+          <div class="node" style="left:0%"><i></i><b>太阳</b><span>24 cm</span></div>
+          <div class="node" style="left:18.3%"><i></i><b>地球</b><span>2.2 mm<br>26 m</span></div>
+          <div class="node" style="left:22.5%"><i></i><b>火星</b><span>1.2 mm<br>39 m</span></div>
+          <div class="node" style="left:41.5%"><i></i><b>木星</b><span>2.5 cm<br>134 m</span></div>
+          <div class="node" style="left:100%"><i></i><b>海王星</b><span>8.5 mm<br>776 m</span></div>
+        </div>
+
+        <div class="scale-foot">
+          <span>横向位置按距离的平方根压缩显示</span>
+          <span>数据来源：NASA · 比例 1 : 58 亿</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-strip">
+    <div class="container cta-strip-inner reveal">
+      <div>
+        <h3>看完了邻居，再看看星星</h3>
+        <p>韦布望远镜拍下的星云与星系，正在太空资讯里等你。</p>
+      </div>
+      <a class="btn btn--gold" href="news.html">
+        前往太空资讯
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="星辰之家首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+          <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+          <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+        </svg>
+        <span class="brand-text"><strong>星辰之家</strong><em>COSMIC HOUSE</em></span>
+      </a>
+      <p>用好奇心丈量宇宙，用文字收藏星光。这是一份写给所有仰望者的太空手记。</p>
+      <div class="footer-socials"><a href="#">微博</a><a href="#">B 站</a><a href="#">小红书</a></div>
+    </div>
+    <div class="footer-col">
+      <h4>探索</h4>
+      <a href="index.html">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html">深空探索</a>
+      <a href="planets.html">星球图鉴</a>
+      <a href="news.html">太空资讯</a>
+    </div>
+    <div class="footer-col">
+      <h4>关于</h4>
+      <a href="about.html">我们的故事</a>
+      <a href="contact.html">星际留言</a>
+      <a href="contact.html#faq">常见问题</a>
+      <a href="contact.html">参观预约</a>
+    </div>
+    <div class="footer-sub">
+      <h4>订阅星讯</h4>
+      <p>每月一封，只写值得抬头看的事。没有垃圾邮件，只有星光。</p>
+      <form class="sub-form" data-subscribe>
+        <input type="email" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit" aria-label="订阅">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 星辰之家 COSMIC HOUSE · 保留所有权利</span>
+    <span class="credits">图片来源：NASA / ESA / JPL-Caltech · 仅用于课程学习</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

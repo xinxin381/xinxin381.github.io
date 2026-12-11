@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星辰之家 · COSMIC HOUSE — 我们来自星尘，也终将奔赴星海</title>
+<meta name="description" content="星辰之家是一个关于宇宙的科普小站：从宇宙起源到八大行星，从韦布望远镜到中国航天，用五个章节讲述人类与星空的故事。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星辰之家首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+        <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+        <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">
+        <strong>星辰之家</strong>
+        <em>COSMIC HOUSE</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html" class="active">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html">深空探索</a>
+      <a href="news.html">太空资讯</a>
+      <a href="planets.html">星球图鉴</a>
+      <a href="contact.html">星际留言</a>
+    </nav>
+
+    <div class="header-side">
+      <span class="header-coord">40.09°N · 116.30°E</span>
+      <a class="btn btn--ghost btn--sm" href="news.html">观测日志</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html" class="active">首页</a>
+  <a href="about.html">关于宇宙</a>
+  <a href="exploration.html">深空探索</a>
+  <a href="news.html">太空资讯</a>
+  <a href="planets.html">星球图鉴</a>
+  <a href="contact.html">星际留言</a>
+  <span class="m-coord">BEIJING · 40.09°N 116.30°E</span>
+</div>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="images/hero.jpg" alt="詹姆斯·韦布空间望远镜拍摄的船底座星云“宇宙悬崖”">
+    </div>
+    <div class="hero-veil"></div>
+    <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+
+    <div class="hero-inner container">
+      <p class="eyebrow">13.8 BILLION YEARS IN THE MAKING</p>
+      <h1>我们来自星尘，<br><span class="gold">也终将奔赴星海。</span></h1>
+      <p class="hero-lead">
+        从伽利略的第一架望远镜，到韦布望向宇宙黎明；从阿波罗的一小步，到阿尔忒弥斯再次启程。
+        这里收藏人类与宇宙相遇的每一个瞬间。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="planets.html">
+          开始探索
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="about.html">了解宇宙</a>
+      </div>
+    </div>
+
+    <div class="hero-stats container">
+      <div class="hero-stat">
+        <strong><span data-count="138">0</span><small>亿年</small></strong>
+        <span>宇宙年龄</span>
+      </div>
+      <div class="hero-stat">
+        <strong><span data-count="8">0</span><small>颗</small></strong>
+        <span>太阳系行星</span>
+      </div>
+      <div class="hero-stat">
+        <strong><span data-count="5800">0</span><small class="plus">+</small></strong>
+        <span>已确认系外行星</span>
+      </div>
+      <div class="hero-stat">
+        <strong><span data-count="1">0</span><small>个</small></strong>
+        <span>我们唯一的家园</span>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#intro" aria-label="向下滚动">
+      <i></i>
+      SCROLL
+    </a>
+  </section>
+
+  <!-- ============ 宇宙简介 ============ -->
+  <section class="section" id="intro">
+    <div class="container split">
+      <div class="split-copy reveal">
+        <p class="eyebrow eyebrow--left">THE COSMOS</p>
+        <h2 class="section-title">宇宙简介</h2>
+        <p class="lead" style="margin-top:24px">宇宙，是一场仍在进行中的<br>盛大爆炸。</p>
+        <p class="body-text">
+          约 138 亿年前，所有空间、时间与物质从一个无限致密的奇点中展开。今天，可观测宇宙的直径已达
+          930 亿光年，容纳着约 2 万亿个星系。我们所在的银河系，只是其中一粒普通的星尘。
+        </p>
+        <p class="body-text">
+          太阳系位于银河系猎户臂的边缘，围绕银河中心旋转一圈需要 2.3 亿年。而你身体里的每一个原子，
+          几乎都曾在某颗恒星的核心中被锻造。
+        </p>
+        <blockquote class="quote-line">“我们是宇宙认识自己的一种方式。”</blockquote>
+        <div class="mini-stats">
+          <div><strong>13.8</strong><span>十亿年 · 宇宙年龄</span></div>
+          <div><strong>930</strong><span>亿光年 · 可观测直径</span></div>
+          <div><strong>2</strong><span>万亿 · 星系数量</span></div>
+        </div>
+        <a class="btn btn--line" href="about.html">
+          了解更多
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <figure class="framed reveal" style="--delay:.12s">
+        <img src="images/intro-galaxy.jpg" alt="仙女座星系，距离地球约 254 万光年">
+        <figcaption>M31 · ANDROMEDA GALAXY · 254 万光年</figcaption>
+        <div class="float-badge">
+          <strong>254 万光年</strong>
+          <span>人类肉眼可见的最远天体</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 太阳系家族 ============ -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">SOLAR SYSTEM</p>
+        <h2 class="section-title">太阳系家族</h2>
+        <p class="section-desc">
+          八大行星，各有各的脾气。从灼热的水星到寒冷的冰巨星，
+          它们围绕同一束光，已经旋转了 46 亿年。
+        </p>
+      </div>
+
+      <div class="planet-grid">
+        <a class="planet-card reveal" href="planets.html">
+          <div class="planet-thumb">
+            <span class="planet-index">01</span>
+            <img src="images/planet-mercury.png" alt="水星表面">
+          </div>
+          <div class="planet-meta">
+            <h3>水星 <em>MERCURY</em></h3>
+            <p>离太阳最近，也最沉默。昼夜温差超过 600℃。</p>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" href="planets.html" style="--delay:.06s">
+          <div class="planet-thumb">
+            <span class="planet-index">02</span>
+            <img src="images/planet-venus.png" alt="金星云层">
+          </div>
+          <div class="planet-meta">
+            <h3>金星 <em>VENUS</em></h3>
+            <p>被浓密二氧化碳包裹的“炼狱”，表面高达 465℃。</p>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" href="planets.html" style="--delay:.12s">
+          <div class="planet-thumb">
+            <span class="planet-index">03</span>
+            <img src="images/planet-earth.png" alt="从太空看地球">
+          </div>
+          <div class="planet-meta">
+            <h3>地球 <em>EARTH</em></h3>
+            <p>目前已知唯一孕育生命的蓝色星球，我们的家。</p>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" href="planets.html">
+          <div class="planet-thumb">
+            <span class="planet-index">04</span>
+            <img src="images/planet-mars.png" alt="火星">
+          </div>
+          <div class="planet-meta">
+            <h3>火星 <em>MARS</em></h3>
+            <p>红色荒原上矗立着 22 公里高的奥林帕斯山。</p>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" href="planets.html" style="--delay:.06s">
+          <div class="planet-thumb">
+            <span class="planet-index">05</span>
+            <img src="images/planet-jupiter.png" alt="木星与大红斑">
+          </div>
+          <div class="planet-meta">
+            <h3>木星 <em>JUPITER</em></h3>
+            <p>太阳系的巨人，体积足以装下 1300 个地球。</p>
+          </div>
+        </a>
+
+        <a class="planet-card reveal" href="planets.html" style="--delay:.12s">
+          <div class="planet-thumb">
+            <span class="planet-index">06</span>
+            <img src="images/planet-saturn.png" alt="土星与光环">
+          </div>
+          <div class="planet-meta">
+            <h3>土星 <em>SATURN</em></h3>
+            <p>太阳系最壮丽的光环，由无数冰粒与岩石组成。</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="center-cta reveal">
+        <a class="btn btn--gold" href="planets.html">
+          查看全部八大行星
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 探索的意义 ============ -->
+  <section class="band">
+    <div class="band-bg">
+      <img src="images/band-meaning.jpg" alt="从月球轨道回望地球，阿尔忒弥斯二号拍摄">
+    </div>
+    <div class="container band-inner">
+      <blockquote>
+        “地球是人类的摇篮，<br>但人类不可能永远生活在摇篮里。”
+        <cite>— 康斯坦丁·齐奥尔科夫斯基 · 1903</cite>
+      </blockquote>
+      <div class="band-side">
+        <p>
+          探索太空，是寻找答案，也是寻找自己。每一次向外的凝视，都在提醒我们：
+          那颗悬浮在阳光中的蓝色尘埃，是目前已知唯一承载生命的地方。
+        </p>
+        <a class="btn btn--ghost" href="about.html">
+          读一读宇宙的故事
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 为什么探索 ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">WHY WE EXPLORE</p>
+        <h2 class="section-title">我们为什么要探索太空</h2>
+        <p class="section-desc">
+          探索不是逃离地球，而是更好地理解它。每一次发射，最终都会回到我们的生活里。
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="feature-media">
+            <img src="images/card-mars.jpg" alt="火星表面与远处的山丘" loading="lazy">
+            <span class="feature-no">01 / 寻找第二家园</span>
+          </div>
+          <div class="feature-body">
+            <h3>寻找第二家园</h3>
+            <p>火星是太阳系中最像地球的行星。天问、好奇号与未来的载人任务，正在回答同一个问题：人类能否在另一颗星球上生存？</p>
+          </div>
+        </article>
+
+        <article class="feature-card reveal" style="--delay:.07s">
+          <div class="feature-media">
+            <img src="images/card-jwst.jpg" alt="詹姆斯·韦布空间望远镜的镜面" loading="lazy">
+            <span class="feature-no">02 / 回望宇宙黎明</span>
+          </div>
+          <div class="feature-body">
+            <h3>回望宇宙黎明</h3>
+            <p>韦布望远镜的红外之眼，能看见 135 亿年前诞生的第一批星系。它拍摄的每一张照片，都是一封来自过去的光。</p>
+          </div>
+        </article>
+
+        <article class="feature-card reveal" style="--delay:.14s">
+          <div class="feature-media">
+            <img src="images/card-iss.jpg" alt="国际空间站掠过地球上空" loading="lazy">
+            <span class="feature-no">03 / 技术落地人间</span>
+          </div>
+          <div class="feature-body">
+            <h3>技术落地人间</h3>
+            <p>记忆海绵、卫星导航、冻干食品、水净化系统……空间站里的每一次实验，都可能改变地球上的日常生活。</p>
+          </div>
+        </article>
+
+        <article class="feature-card reveal" style="--delay:.21s">
+          <div class="feature-media">
+            <img src="images/card-earth.jpg" alt="蓝色弹珠：从太空看到的地球" loading="lazy">
+            <span class="feature-no">04 / 守护唯一地球</span>
+          </div>
+          <div class="feature-body">
+            <h3>守护唯一地球</h3>
+            <p>卫星监测气候、森林与海洋。只有从足够远的地方回望，我们才会真正理解“家园”二字的重量。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEEP SPACE TEASER ============ -->
+  <section class="section explore-teaser">
+    <div class="container">
+      <div class="teaser-copy reveal">
+        <p class="eyebrow eyebrow--left">DEEP SPACE</p>
+        <h2 class="section-title">比远方更远的地方</h2>
+        <p class="body-text">
+          1977 年，两艘旅行者号带着一张镀金唱片离开地球。今天，它们已经越过日球层，
+          在星际介质里继续前行——距离我们超过 160 个天文单位，信号单程要走 23 个小时。
+        </p>
+        <div class="teaser-stats">
+          <div><strong>167<small>AU</small></strong><span>旅行者 1 号距日</span></div>
+          <div><strong>23.2<small>h</small></strong><span>单程光行时</span></div>
+          <div><strong>1977</strong><span>离开地球</span></div>
+        </div>
+        <a class="btn btn--gold magnetic" href="exploration.html">
+          进入深空探索
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="teaser-visual reveal" aria-hidden="true">
+        <span class="ring"></span>
+        <span class="ring"></span>
+        <span class="ring"></span>
+        <span class="teaser-core"></span>
+        <span class="teaser-badge">VOYAGER · INTERSTELLAR SPACE</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="星辰之家首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+          <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+          <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <strong>星辰之家</strong>
+          <em>COSMIC HOUSE</em>
+        </span>
+      </a>
+      <p>用好奇心丈量宇宙，用文字收藏星光。这是一份写给所有仰望者的太空手记。</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="微博">微博</a>
+        <a href="#" aria-label="哔哩哔哩">B 站</a>
+        <a href="#" aria-label="小红书">小红书</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>探索</h4>
+      <a href="index.html">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html">深空探索</a>
+      <a href="planets.html">星球图鉴</a>
+      <a href="news.html">太空资讯</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>关于</h4>
+      <a href="about.html">我们的故事</a>
+      <a href="contact.html">星际留言</a>
+      <a href="contact.html#faq">常见问题</a>
+      <a href="contact.html">参观预约</a>
+    </div>
+
+    <div class="footer-sub">
+      <h4>订阅星讯</h4>
+      <p>每月一封，只写值得抬头看的事。没有垃圾邮件，只有星光。</p>
+      <form class="sub-form" data-subscribe>
+        <input type="email" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit" aria-label="订阅">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 星辰之家 COSMIC HOUSE · 保留所有权利</span>
+    <span class="credits">图片来源：NASA / ESA / JPL-Caltech · 仅用于课程学习</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

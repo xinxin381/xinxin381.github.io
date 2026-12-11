@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>太空资讯 · 星辰之家</title>
+<meta name="description" content="来自 NASA、ESA 与中国航天的太空资讯：韦布望远镜、阿尔忒弥斯登月、嫦娥探月、火星车与黑洞观测。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星辰之家首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+        <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+        <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+      </svg>
+      <span class="brand-text"><strong>星辰之家</strong><em>COSMIC HOUSE</em></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html">深空探索</a>
+      <a href="news.html" class="active">太空资讯</a>
+      <a href="planets.html">星球图鉴</a>
+      <a href="contact.html">星际留言</a>
+    </nav>
+    <div class="header-side">
+      <span class="header-coord">40.09°N · 116.30°E</span>
+      <a class="btn btn--ghost btn--sm" href="news.html">观测日志</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">首页</a>
+  <a href="about.html">关于宇宙</a>
+  <a href="exploration.html">深空探索</a>
+  <a href="news.html" class="active">太空资讯</a>
+  <a href="planets.html">星球图鉴</a>
+  <a href="contact.html">星际留言</a>
+  <span class="m-coord">BEIJING · 40.09°N 116.30°E</span>
+</div>
+
+<main>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <img src="images/banner-news.jpg" alt="创生之柱：哈勃望远镜拍摄的鹰状星云">
+    <div class="container page-hero-inner">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="index.html">首页</a><span class="sep">/</span><span>太空资讯</span>
+      </nav>
+      <p class="eyebrow eyebrow--left">SPACE JOURNAL</p>
+      <h1>太空资讯</h1>
+      <p class="page-sub">
+        来自星空的新闻。韦布的每一次曝光、火星车的每一段车辙、
+        火箭升空的每一声轰鸣，都在这里留下记录。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED ============ -->
+  <section class="section section--tight">
+    <div class="container">
+      <article class="news-featured reveal">
+        <div class="news-featured-media">
+          <img src="images/news-carina.jpg" alt="韦布望远镜拍摄的船底座星云“宇宙悬崖”">
+        </div>
+        <div class="news-featured-body">
+          <span class="tag">深空观测</span>
+          <h2><a href="news-detail.html">韦布眼中的“宇宙悬崖”：一片正在孕育恒星的星云</a></h2>
+          <p>
+            在船底座星云西侧，一片高约 7 光年的气体与尘埃壁被年轻恒星的光芒雕刻成陡峭的“悬崖”。
+            韦布望远镜用红外之眼穿透尘埃，第一次让我们看清藏在壁内的原恒星。
+          </p>
+          <div class="meta" style="margin:22px 0 0">
+            <span>2026.11.28</span><span class="dot"></span><span>观测日志</span><span class="dot"></span><span>阅读约 9 分钟</span>
+          </div>
+          <a class="btn btn--line" href="news-detail.html">
+            阅读全文
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ GRID ============ -->
+  <section class="section section--flush-top">
+    <div class="container">
+      <div class="section-head reveal" style="margin-bottom:0">
+        <p class="eyebrow">LATEST STORIES</p>
+        <h2 class="section-title">最新观测</h2>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="资讯分类">
+        <button class="active" data-filter="all" role="tab">全部</button>
+        <button data-filter="mission" role="tab">航天任务</button>
+        <button data-filter="observation" role="tab">深空观测</button>
+        <button data-filter="universe" role="tab">宇宙探索</button>
+        <span class="count" id="newsCount">共 8 篇</span>
+      </div>
+
+      <div class="news-grid">
+
+        <article class="news-card reveal" data-cat="mission">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-earthset.jpg" alt="从猎户座飞船舷窗看到地球落在月球地平线下" loading="lazy">
+            <span class="tag">航天任务</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2026.04.09</span><span class="dot"></span><span>7 分钟</span></div>
+            <h3><a href="news-detail.html">阿尔忒弥斯二号：人类时隔半个世纪再度绕月</a></h3>
+            <p>四名宇航员搭乘猎户座飞船完成绕月飞行，并在归途中拍下“地落”——地球缓缓沉入月球地平线。</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="mission" style="--delay:.06s">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-moon.jpg" alt="月球表面的环形山" loading="lazy">
+            <span class="tag">航天任务</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2026.03.18</span><span class="dot"></span><span>6 分钟</span></div>
+            <h3><a href="news-detail.html">嫦娥六号月背样品，正在改写月球的“两面史”</a></h3>
+            <p>1935.3 克来自月球背面的土壤，让科学家第一次能直接比较月球两面的火山活动与物质组成。</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="universe" style="--delay:.12s">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-curiosity.jpg" alt="好奇号火星车在火星表面的自拍" loading="lazy">
+            <span class="tag">宇宙探索</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2026.02.27</span><span class="dot"></span><span>5 分钟</span></div>
+            <h3><a href="news-detail.html">好奇号的第 4000 个火星日：一块石头里的水痕</a></h3>
+            <p>毅力谷的泥岩中保存着古代湖泊的化学指纹，证明火星曾经拥有可以维持液态水的环境。</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="observation">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-aurora.jpg" alt="从国际空间站拍摄的极光与地球边缘" loading="lazy">
+            <span class="tag">深空观测</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2026.01.15</span><span class="dot"></span><span>4 分钟</span></div>
+            <h3><a href="news-detail.html">从 400 公里高空看极光：地球的绿色呼吸</a></h3>
+            <p>太阳风与地磁场相遇，在极区上空点亮 100 公里高的光幕。空间站恰好路过，记录下这场光的潮汐。</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="observation" style="--delay:.06s">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-blackhole.jpg" alt="黑洞吸积盘的艺术家想象图" loading="lazy">
+            <span class="tag">深空观测</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2025.12.08</span><span class="dot"></span><span>8 分钟</span></div>
+            <h3><a href="news-detail.html">黑洞并不“黑”：吸积盘上的明亮漩涡</a></h3>
+            <p>当物质以接近光速坠入黑洞，摩擦会点燃宇宙中最亮的灯塔。能量如何逃离引力陷阱？</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="observation" style="--delay:.12s">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-deepfield.jpg" alt="哈勃深场中密密麻麻的遥远星系" loading="lazy">
+            <span class="tag">深空观测</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2025.11.20</span><span class="dot"></span><span>10 分钟</span></div>
+            <h3><a href="news-detail.html">哈勃深场：把镜头对准一片“什么都没有”的天空</a></h3>
+            <p>1995 年，天文学家做了一个大胆的决定。十天之后，那片空无一物的天区里出现了近 3000 个星系。</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="mission">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-voyager.jpg" alt="旅行者号镀金唱片在洁净室中被安装" loading="lazy">
+            <span class="tag">航天任务</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2025.10.02</span><span class="dot"></span><span>6 分钟</span></div>
+            <h3><a href="news-detail.html">镀金唱片：写给外星人的一封 12 英寸情书</a></h3>
+            <p>115 张图片、90 分钟音乐、55 种语言的问候。它被装在旅行者号身上，正以每秒 17 公里的速度离开太阳系。</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="observation" style="--delay:.06s">
+          <a class="news-thumb" href="news-detail.html">
+            <img src="images/news-milkyway.jpg" alt="银河系红外与微波波段的条带图" loading="lazy">
+            <span class="tag">深空观测</span>
+          </a>
+          <div class="news-body">
+            <div class="meta"><span>2025.09.18</span><span class="dot"></span><span>5 分钟</span></div>
+            <h3><a href="news-detail.html">银河系的“侧影”：我们如何画出自己家星系的地图</a></h3>
+            <p>我们被困在银河系内部，没法飞出去拍一张全景。天文学家靠红外、射电与恒星计数，一点点拼出了这条 10 万光年的旋臂。</p>
+            <a class="news-more" href="news-detail.html">继续阅读
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <nav class="pagination" aria-label="分页">
+        <span class="disabled">上一页</span>
+        <span class="current">1</span>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <span>…</span>
+        <a href="#">8</a>
+        <a href="#">下一页</a>
+      </nav>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="星辰之家首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="6.4" stroke="currentColor" stroke-width="1.2"/>
+          <ellipse class="orbit" cx="20" cy="20" rx="16" ry="6.2" transform="rotate(-24 20 20)" stroke="currentColor" stroke-width="1" opacity=".65"/>
+          <circle cx="32.6" cy="13.4" r="1.5" fill="currentColor"/>
+        </svg>
+        <span class="brand-text"><strong>星辰之家</strong><em>COSMIC HOUSE</em></span>
+      </a>
+      <p>用好奇心丈量宇宙，用文字收藏星光。这是一份写给所有仰望者的太空手记。</p>
+      <div class="footer-socials"><a href="#">微博</a><a href="#">B 站</a><a href="#">小红书</a></div>
+    </div>
+    <div class="footer-col">
+      <h4>探索</h4>
+      <a href="index.html">首页</a>
+      <a href="about.html">关于宇宙</a>
+      <a href="exploration.html">深空探索</a>
+      <a href="planets.html">星球图鉴</a>
+      <a href="news.html">太空资讯</a>
+    </div>
+    <div class="footer-col">
+      <h4>关于</h4>
+      <a href="about.html">我们的故事</a>
+      <a href="contact.html">星际留言</a>
+      <a href="contact.html#faq">常见问题</a>
+      <a href="contact.html">参观预约</a>
+    </div>
+    <div class="footer-sub">
+      <h4>订阅星讯</h4>
+      <p>每月一封，只写值得抬头看的事。没有垃圾邮件，只有星光。</p>
+      <form class="sub-form" data-subscribe>
+        <input type="email" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit" aria-label="订阅">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 星辰之家 COSMIC HOUSE · 保留所有权利</span>
+    <span class="credits">图片来源：NASA / ESA / JPL-Caltech · 仅用于课程学习</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
